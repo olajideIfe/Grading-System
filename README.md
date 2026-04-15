@@ -3,7 +3,6 @@
 A simple and interactive student grading system built with JavaScript.  
 This application allows users to input student details and subject scores, then automatically calculates the total, average, grade, and performance comment.
 
----
 
 ## 🚀 Features
 
@@ -17,7 +16,6 @@ This application allows users to input student details and subject scores, then 
 - Dynamic display of results  
 - Clean and responsive UI using Tailwind CSS  
 
----
 
 ## 🛠️ Built With
 
@@ -25,13 +23,11 @@ This application allows users to input student details and subject scores, then 
 - JavaScript  
 - Tailwind CSS  
 
----
 
 ## 📸 Preview
 
 ![App Preview](assets/preview.png)
 
----
 
 ## 🧠 What I Learned
 
@@ -41,13 +37,11 @@ This application allows users to input student details and subject scores, then 
 - Writing cleaner and more structured code  
 - Improving UI with Tailwind CSS  
 
----
 
 ## 🔗 Live Demo
 
-👉 (Add your Vercel or GitHub Pages link here)
+👉 https://grading-system-tau.vercel.app/
 
----
 
 ## 📌 Future Improvements
 
@@ -56,12 +50,11 @@ This application allows users to input student details and subject scores, then 
 - Store student records  
 - Improve UI/UX with animations  
 
----
 
 ## 📫 Connect With Me
 
-- LinkedIn: (Add your LinkedIn link here)
+- LinkedIn: https://www.linkedin.com/in/ifedolapo-olajide-09aa0738b
+- GitHub: https://github.com/olajideIfe
 
----
 
 ✨ This project is part of my journey into frontend development and React.
