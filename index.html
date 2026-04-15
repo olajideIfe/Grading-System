@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Report System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-[#d7ccc8] to-[#4e342e] min-h-screen flex items-center justify-center">
+
+  <div class="bg-white rounded-xl shadow-xl p-8 w-full max-w-lg">
+
+    <h2 class="text-2xl font-bold text-center mb-6 text-[#4e342e]">
+      Student Report Sheet
+    </h2>
+
+    <input id="name" type="text" placeholder="Student Name" class="w-full mb-3 p-3 border rounded">
+    <input id="exam" type="text" placeholder="Exam Number" class="w-full mb-5 p-3 border rounded">
+
+    <div class="grid grid-cols-2 gap-3">
+      <input id="math" type="number" placeholder="Maths" class="p-3 border rounded">
+      <input id="english" type="number" placeholder="English" class="p-3 border rounded">
+      <input id="chemistry" type="number" placeholder="Chemistry" class="p-3 border rounded">
+      <input id="biology" type="number" placeholder="Biology" class="p-3 border rounded">
+      <input id="physics" type="number" placeholder="Physics" class="p-3 border rounded">
+      <input id="government" type="number" placeholder="Government" class="p-3 border rounded">
+    </div>
+
+    <button onclick="generateReport()" 
+      class="w-full mt-6 bg-[#4e342e] text-white py-3 rounded hover:bg-[#3e2723] transition">
+      Generate Report
+    </button>
+
+    <div id="result" class="mt-6 hidden bg-gray-100 p-4 rounded"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
